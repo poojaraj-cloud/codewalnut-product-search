@@ -1,0 +1,46 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1b2434;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-weight: 400;
+
+  --ink: #1b2434;
+  --muted: #6b7484;
+  --line: #e6eaf0;
+  --surface: #ffffff;
+  --accent: #3159c9;
+  --accent-dark: #2448ad;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgb(49 89 201 / 25%);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #173071;
+  background: #dce6ff;
+}
